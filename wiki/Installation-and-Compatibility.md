@@ -9,7 +9,7 @@
 | Mod Loader | NeoForge `21.1.72+` | Tested on `21.1.268`, range `[21.1.72,21.2)` |
 | Java | Java `21` | Standard for MC 1.21.1 |
 | Dependencies | None | No external library mods needed |
-| Languages | English (`en_us`), Russian (`ru_ru`) | Included in the jar |
+| Language | English (`en_us`) | Included in the jar |
 
 ### Installing
 - **Singleplayer:** put `apeiria-1.0.0.jar` into your `mods/` folder
