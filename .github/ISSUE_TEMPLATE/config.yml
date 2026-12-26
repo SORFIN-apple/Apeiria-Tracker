@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Technical Wiki (Spoiler-Free)
+  - name: Technical Wiki (no spoilers)
     url: https://github.com/SORFIN-apple/Apeiria-Tracker/blob/main/wiki/Home.md
-    about: Check installation requirements, Sodium/Iris incompatibility, config options, and troubleshooting before opening a ticket.
+    about: Requirements, Sodium/Iris incompatibility, config options and common fixes

@@ -1,21 +1,14 @@
-**Home** · [Installation & Compatibility](Installation-and-Compatibility.md) · [Configuration & Multiplayer](Configuration-and-Multiplayer.md) · [Troubleshooting & FAQ](Troubleshooting-and-FAQ.md)
+**Home** | [Installation & Compatibility](Installation-and-Compatibility.md) | [Configuration & Multiplayer](Configuration-and-Multiplayer.md) | [Troubleshooting & FAQ](Troubleshooting-and-FAQ.md)
 
-# Apeiria Technical Wiki (Spoiler-Free)
+# Apeiria Technical Wiki
 
-Welcome to the official technical wiki for **Apeiria** (Minecraft `1.21.1` / NeoForge `21.1.72+`).
+Technical documentation for **Apeiria** (Minecraft 1.21.1 / NeoForge 21.1.72+).
 
-> **Spoiler-Free Policy:** Apeiria is designed to be experienced blind. This wiki intentionally covers **only technical topics**—installation, compatibility, configuration, multiplayer, and troubleshooting—with **no walkthroughs or story spoilers**.
+This wiki covers only setup, compatibility, config options and troubleshooting. There are no story spoilers or walkthroughs here since the mod is meant to be played blind.
 
----
+### Pages
+- [Installation & Compatibility](Installation-and-Compatibility.md) - requirements, multiplayer install, incompatible mods and system dialog info
+- [Configuration & Multiplayer](Configuration-and-Multiplayer.md) - all config keys (`apeiria-common.toml` and `apeiria-client.toml`), co-op notes and operator commands
+- [Troubleshooting & FAQ](Troubleshooting-and-FAQ.md) - launch errors, shader FPS tuning, disabling native dialogs and `/apeiria exit`
 
-## Pages
-
-- **[Installation & Compatibility](Installation-and-Compatibility.md)** — Requirements, client/server setup, Sodium/Iris incompatibility, and external system interaction disclosure.
-- **[Configuration & Multiplayer](Configuration-and-Multiplayer.md)** — All `1.0.0` config options (`apeiria-common.toml` & `apeiria-client.toml`), multiplayer notes, and operator commands.
-- **[Troubleshooting & FAQ](Troubleshooting-and-FAQ.md)** — Fixes for launch blocks, shader FPS tuning, disabling native dialogs, and stuck-player recovery.
-
----
-
-## Need to Report a Bug?
-
-Head to the **[Issue Tracker](https://github.com/SORFIN-apple/Apeiria-Tracker/issues/new/choose)** and include a link to your `logs/latest.log` (for example via [mclo.gs](https://mclo.gs/)). Reports in **English or Russian** are welcome.
+Found a bug? Open an issue on the [Issue Tracker](https://github.com/SORFIN-apple/Apeiria-Tracker/issues/new/choose) (English or Russian) and attach your `logs/latest.log` via [mclo.gs](https://mclo.gs/).
