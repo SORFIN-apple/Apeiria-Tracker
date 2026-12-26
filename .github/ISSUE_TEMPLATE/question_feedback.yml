@@ -1,0 +1,17 @@
+name: Question or Feedback
+description: Ask a technical/compatibility question or share general feedback (EN or RU).
+title: "[Feedback]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please avoid posting major spoilers in issue titles so other players can browse the tracker safely.
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Question / Feedback
+      description: Describe your question, compatibility report, or feedback.
+    validations:
+      required: true

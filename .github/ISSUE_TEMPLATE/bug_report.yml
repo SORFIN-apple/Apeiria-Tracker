@@ -1,0 +1,80 @@
+name: Bug Report
+description: Report a bug, crash, visual/audio glitch, or multiplayer desync in Apeiria.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Reports in **English or Russian** are welcome.
+        Please check the [Spoiler-Free Technical Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/wiki) first for common setup fixes.
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Apeiria Version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge_version
+    attributes:
+      label: NeoForge Version (Minecraft 1.21.1)
+      placeholder: "e.g. 21.1.268"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Play Mode
+      options:
+        - Singleplayer
+        - Multiplayer (Dedicated Server)
+        - Multiplayer (LAN)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 10 / 11
+        - Linux (X11)
+        - Linux (Wayland)
+        - macOS
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: renderer_check
+    attributes:
+      label: Renderer Check
+      options:
+        - label: I confirm Sodium, Embeddium, Iris, Oculus, and OptiFine are NOT installed.
+          required: true
+
+  - type: input
+    id: other_mods
+    attributes:
+      label: Other Installed Mods / GPU (optional)
+      placeholder: "e.g. None (vanilla NeoForge), RTX 3060"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened & Steps to Reproduce
+      description: Describe what went wrong, where it happened, and how to reproduce it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Crash Report
+      description: Paste a link to `logs/latest.log` or your crash report (recommended via https://mclo.gs/).
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: false
