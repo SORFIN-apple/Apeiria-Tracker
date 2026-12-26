@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for reporting an issue! Reports in **English or Russian** are welcome.
-        Please check the [Spoiler-Free Technical Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/wiki) first for common setup fixes.
+        Please check the [Spoiler-Free Technical Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/blob/main/wiki/Home.md) first for common setup fixes.
 
   - type: input
     id: mod_version

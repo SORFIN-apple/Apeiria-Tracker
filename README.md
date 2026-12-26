@@ -9,7 +9,7 @@ Official public **issue tracker** and **spoiler-free technical wiki** for **Apei
 ## Quick Links
 
 - **Report a Bug / Issue:** [Open a new issue](https://github.com/SORFIN-apple/Apeiria-Tracker/issues/new/choose)
-- **Technical Wiki (Spoiler-Free):** [Visit the Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/wiki)
+- **Technical Wiki (Spoiler-Free):** [Read the Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/blob/main/wiki/Home.md)
 
 ---
 
@@ -27,4 +27,4 @@ Official public **issue tracker** and **spoiler-free technical wiki** for **Apei
 Официальный трекер багов и техническая вики без спойлеров для мода **Apeiria** (Minecraft `1.21.1`, NeoForge `21.1.72+`, All Rights Reserved — исходный код здесь не публикуется).
 
 - **Сообщить о баге:** [создать Issue](https://github.com/SORFIN-apple/Apeiria-Tracker/issues/new/choose) (желательно приложить ссылку на `logs/latest.log` через [mclo.gs](https://mclo.gs/)).
-- **Техническая вики (без спойлеров):** [открыть Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/wiki).
+- **Техническая вики (без спойлеров):** [открыть Wiki](https://github.com/SORFIN-apple/Apeiria-Tracker/blob/main/wiki/Home.md).
