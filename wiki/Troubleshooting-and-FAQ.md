@@ -5,17 +5,16 @@
 ### Game blocks launch with an incompatibility screen
 Remove **Sodium**, **Embeddium**, **Iris**, **Oculus** and **OptiFine**. Apeiria requires the vanilla NeoForge 1.21.1 renderer.
 
+### F3 debug screen shows `Minecraft 24w31b-int`
+This is an intentional atmospheric detail from Apeiria. Your Minecraft 1.21.1 / NeoForge installation is completely untouched.
+
 ### Low FPS in shader-heavy areas
-Open **Mods -> Apeiria -> Config -> Client & Graphics**:
+Open **Mods -> Apeiria -> Config -> Graphics**:
 - Set `qualityPreset` to `LOW`
 - Keep `adaptiveResolution` enabled and `targetFps` around `60`
-- If needed, set `manualRenderScale` (for example `0.65`)
 
-### Turning off native OS dialogs
-In **Mods -> Apeiria -> Config -> Client & Graphics** (or `config/apeiria-client.toml`), set `nativeIonaDialogs = false` and `nativeOsErrorDialog = false`. Everything stays playable with in-game UI.
-
-### Clearing `simulateWorldLockout`
-Open **Mods -> Apeiria -> Config** from the Title Screen (or edit `config/apeiria-common.toml`), set `simulateWorldLockout = false` and rejoin the world. Save files on disk are untouched.
+### Stopping Minecraft from closing at the end of the finale
+Open **Mods -> Apeiria -> Config -> Gameplay** (or edit `config/apeiria-common.toml`) and set `crashGameOnTerminalCollapse = false`. Your saves and inventory are always safe either way.
 
 ### Stuck player / quick exit
 Run `/apeiria exit` (or `/apeiria exit <playerName>` as an operator).

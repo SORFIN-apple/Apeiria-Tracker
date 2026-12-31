@@ -3,3 +3,6 @@ contact_links:
   - name: Technical Wiki (no spoilers)
     url: https://github.com/SORFIN-apple/Apeiria-Tracker/blob/main/wiki/Home.md
     about: Requirements, Sodium/Iris incompatibility, config options and common fixes
+  - name: Discord
+    url: https://discord.com/invite/nWH2fhSmpW
+    about: Community chat, questions and updates

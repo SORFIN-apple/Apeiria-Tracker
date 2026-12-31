@@ -12,7 +12,7 @@ body:
     id: mod_version
     attributes:
       label: Apeiria Version
-      placeholder: "1.0.0"
+      placeholder: "0.8.0"
     validations:
       required: true
 

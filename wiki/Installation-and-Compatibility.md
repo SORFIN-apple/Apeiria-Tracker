@@ -12,18 +12,17 @@
 | Language | English (`en_us`) | Included in the jar |
 
 ### Installing
-- **Singleplayer:** put `apeiria-1.0.0.jar` into your `mods/` folder
+- **Singleplayer:** put `apeiria-neoforge-1.21.1-0.8.0.jar` into your `mods/` folder
 - **Multiplayer / LAN:** install the mod on **both the server and every client**
 - Headphones with Master and Ambient/Environment sound enabled are strongly recommended
 
 ### Incompatible Mods
 Apeiria relies on Minecraft's vanilla NeoForge 1.21.1 renderer for its custom shaders and offscreen passes:
-- **Sodium, Embeddium, Iris, Oculus:** incompatible, NeoForge will refuse to launch if any of these are installed
+- **Sodium, Embeddium, Iris, Oculus:** hard incompatible — NeoForge will refuse to launch if any of these are installed
 - **OptiFine:** unsupported on NeoForge 1.21.1
 
-### Native System Dialogs
-During late-game sequences, Apeiria optionally shows native OS dialog windows (Windows, Linux X11/Wayland, macOS):
-- You can turn them off anytime in **Mods -> Apeiria -> Config** (`nativeIonaDialogs` and `nativeOsErrorDialog`) to use in-game UI instead without skipping anything
-- The mod never modifies or deletes save files or user files, and never runs PowerShell
-- Closing the client at the end of the alternate finale (`crashGameOnTerminalCollapse`) is off (`false`) by default
-- Simulated lockout (`simulateWorldLockout`) is also off (`false`) by default and never touches saves on disk
+### Native System Dialogs & Finale Close
+During late-game sequences, Apeiria shows native OS dialog windows (Windows Win32, Linux X11/Wayland including Flatpak, macOS `osascript`), automatically falling back to in-game UI if no native dialog backend is available:
+- At the end of the finale, Apeiria cleanly closes Minecraft by default (`crashGameOnTerminalCollapse = true`) **after** safely saving the world and restoring your Overworld position and inventory
+- You can turn off client closing anytime in **Mods -> Apeiria -> Config** (`crashGameOnTerminalCollapse = false`) to return directly to the Overworld instead
+- The mod never accesses the network, never modifies or deletes save files or OS files, and never runs PowerShell
